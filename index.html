@@ -1,83 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#21123f">
-<meta name="description" content="Welcome to SPANKY VEMPIRE — a silly little monster bank where big imaginations save, learn and play.">
-<title>SPANKY VEMPIRE — The Monster Money Vault</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24103d">
+<meta name="description" content="Welcome to SPANKY VEMPIRE — a colourful monster kingdom for curious kids and big imaginations.">
+<title>WELCOME TO SPANKY VEMPIRE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Fredoka:wght@400;500;600;700&family=Righteous&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#21123f;--purple:#6d35b1;--violet:#a66aff;--orange:#ff8b35;--lime:#d7ff57;--pink:#ff72b6;--teal:#53e0cb;--cream:#fff6df;--white:#fffdf8;--shadow:0 12px 0 #21123f;--line:3px solid var(--ink)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Fredoka',sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer}.topbar{background:var(--ink);color:white;padding:10px 5vw;display:flex;justify-content:space-between;align-items:center;font-weight:600;letter-spacing:.04em;font-size:.9rem}.topbar span:last-child{color:var(--lime)}header{padding:18px 5vw;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;z-index:3}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.brand-mark{width:52px;height:52px;border:3px solid var(--ink);border-radius:17px;background:var(--lime);display:grid;place-items:center;font-size:30px;box-shadow:4px 4px 0 var(--ink);transform:rotate(-7deg)}.brand-name{font-family:'Creepster',cursive;font-size:2.05rem;line-height:.9;letter-spacing:.03em}.brand-name small{font-family:'Fredoka';display:block;font-size:.62rem;letter-spacing:.19em;font-weight:700;margin-top:5px}.nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:10px 14px;border:2px solid transparent;border-radius:30px}.nav a:hover{border-color:var(--ink);background:var(--lime)}.hero{margin:10px 5vw 55px;background:var(--purple);border:var(--line);border-radius:34px;box-shadow:var(--shadow);min-height:440px;position:relative;overflow:hidden;padding:55px 6%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;color:white}.hero:before{content:"";position:absolute;width:430px;height:430px;border-radius:50%;background:var(--violet);right:8%;top:40px;opacity:.6}.hero:after{content:"✦  ·  ✧  ·  ✦";position:absolute;right:4%;top:8%;font-size:2rem;color:var(--lime);letter-spacing:12px;transform:rotate(12deg)}.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:var(--lime);font-size:.82rem}.hero h1{font-family:'Creepster',cursive;font-size:clamp(4rem,8vw,7.8rem);line-height:.82;margin:15px 0 22px;letter-spacing:.02em;text-shadow:5px 5px 0 var(--ink)}.hero h1 em{font-style:normal;color:var(--orange)}.hero p{font-size:1.2rem;line-height:1.5;max-width:520px;color:#fff2ff}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{border:3px solid var(--ink);border-radius:16px;padding:13px 20px;font-weight:700;box-shadow:4px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s}.btn:hover{transform:translate(2px,2px);box-shadow:2px 3px 0 var(--ink)}.btn-lime{background:var(--lime);color:var(--ink)}.btn-white{background:white;color:var(--ink)}.hero-art{position:relative;z-index:1;display:grid;place-items:center;min-height:300px}.vault-door{width:min(330px,75vw);aspect-ratio:1;border:12px solid var(--ink);border-radius:50%;background:repeating-conic-gradient(from 0deg,var(--orange) 0deg 12deg,#ffb65c 12deg 24deg);box-shadow:inset 0 0 0 12px #ffd28b,0 15px 0 var(--ink);display:grid;place-items:center;transform:rotate(-8deg)}.vault-inner{width:72%;height:72%;border:9px solid var(--ink);border-radius:50%;background:var(--teal);display:grid;place-items:center;position:relative;box-shadow:inset 0 0 0 7px #b8fff1}.monster{font-size:clamp(7rem,15vw,10rem);filter:drop-shadow(5px 7px 0 var(--ink));transform:rotate(8deg)}.orbit{position:absolute;font-size:2.2rem}.orbit.one{top:7%;left:5%}.orbit.two{bottom:4%;right:5%}.sticker{position:absolute;z-index:2;background:var(--pink);color:var(--ink);border:3px solid var(--ink);border-radius:50%;padding:15px 18px;font-family:'Righteous';font-size:1rem;transform:rotate(12deg);right:0;bottom:12%;box-shadow:4px 4px 0 var(--ink)}.section{padding:10px 5vw 58px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.section h2{font-family:'Creepster';font-size:clamp(2.7rem,5vw,4rem);margin:0;line-height:1}.section-head p{margin:0;max-width:400px;color:#594b70;font-weight:500}.dashboard{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.panel{border:var(--line);border-radius:26px;padding:25px;background:var(--white);box-shadow:7px 8px 0 var(--ink)}.balance-panel{background:var(--lime);position:relative;overflow:hidden}.balance-panel:after{content:"$";position:absolute;font-family:'Righteous';font-size:15rem;right:20px;top:-40px;opacity:.09}.panel-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.15em;font-weight:700}.balance{font-family:'Righteous';font-size:clamp(3.5rem,7vw,5.7rem);line-height:1;margin:12px 0}.balance small{font-family:'Fredoka';font-size:1.1rem}.balance-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.balance-actions .btn{font-size:.95rem;padding:10px 16px}.mini-stat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.stat{background:#fff9d9;border:2px solid var(--ink);border-radius:14px;padding:12px}.stat strong{display:block;font-family:'Righteous';font-size:1.5rem}.stat span{font-size:.8rem;font-weight:600}.side-panel{background:var(--pink)}.side-panel h3,.goal h3,.quest h3{font-family:'Righteous';margin:0 0 8px;font-size:1.35rem}.side-panel p{line-height:1.45}.progress{height:15px;border:2px solid var(--ink);border-radius:20px;background:white;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:35%;background:var(--teal);border-right:2px solid var(--ink)}.goal-grid,.quest-grid,.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.goal,.quest,.feature{border:var(--line);border-radius:22px;padding:20px;background:white;box-shadow:5px 6px 0 var(--ink)}.goal:nth-child(2){background:#dffaff}.goal:nth-child(3){background:#ffe0f0}.goal-icon{font-size:2.5rem}.goal .progress span{width:var(--progress);background:var(--orange)}.goal small{font-weight:600;color:#655778}.quest{background:#fff0cf;display:flex;flex-direction:column;align-items:flex-start}.quest:nth-child(2){background:#e9ddff}.quest:nth-child(3){background:#d9fff5}.quest-icon{font-size:2.4rem;margin-bottom:8px}.quest p{line-height:1.4;flex:1}.quest .btn{padding:9px 13px;background:var(--lime);font-size:.9rem}.quest.done{opacity:.75}.quest.done .btn{background:var(--teal)}.feature{background:var(--ink);color:white;text-align:center;box-shadow:5px 6px 0 var(--orange)}.feature .icon{font-size:2.8rem}.feature h3{font-family:'Righteous';font-size:1.2rem}.feature p{color:#e8dafa;line-height:1.4}.ticker{margin:0 5vw 55px;background:var(--orange);border:var(--line);border-radius:20px;padding:15px;text-align:center;font-family:'Righteous';font-size:1.25rem;box-shadow:5px 6px 0 var(--ink);transform:rotate(-1deg)}.grownups{background:#e8dcff;border-top:var(--line);padding:32px 5vw;display:flex;align-items:center;justify-content:space-between;gap:25px}.grownups h2{font-family:'Righteous';margin:0 0 6px;font-size:1.35rem}.grownups p{margin:0;max-width:750px;line-height:1.5}.grownups a{color:var(--ink);font-weight:700}footer{background:var(--ink);color:#e9defb;padding:25px 5vw;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:.9rem}footer strong{color:var(--lime)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,150px);background:var(--ink);color:white;padding:14px 20px;border:2px solid var(--lime);border-radius:15px;z-index:10;font-weight:700;transition:transform .3s;box-shadow:0 5px 0 #0005}.toast.show{transform:translate(-50%,0)}.tiny{font-size:.8rem;color:#594b70;font-weight:600}
-@media(max-width:800px){header{align-items:flex-start;flex-direction:column}.nav{justify-content:flex-start}.hero{grid-template-columns:1fr;text-align:center;padding:42px 7%;gap:20px}.hero p{margin-inline:auto}.hero-actions{justify-content:center}.hero-art{min-height:260px}.vault-door{width:250px}.dashboard{grid-template-columns:1fr}.goal-grid,.quest-grid,.feature-grid{grid-template-columns:1fr 1fr}.section-head{align-items:flex-start;flex-direction:column}.grownups{align-items:flex-start;flex-direction:column}}
-@media(max-width:520px){.goal-grid,.quest-grid,.feature-grid{grid-template-columns:1fr}.topbar{font-size:.72rem}.brand-name{font-size:1.8rem}.hero h1{font-size:4.2rem}.panel{padding:20px}.ticker{font-size:1rem}}
+:root{color-scheme:dark;--purple:#281044;--purple2:#512078;--orange:#ff8a24;--lime:#c9f36a;--pink:#ff6db6;--teal:#56e0d0;--ink:#160b25}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--ink);color:#fff}
+body{font-family:'Fredoka',sans-serif;overflow:hidden}
+.stage{position:relative;isolation:isolate;display:grid;min-height:100svh;place-items:center;padding:32px 22px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(126,58,174,.55),transparent 36%),radial-gradient(ellipse at 12% 12%,rgba(255,115,36,.22),transparent 30%),radial-gradient(ellipse at 88% 88%,rgba(78,220,197,.18),transparent 32%),linear-gradient(145deg,#170a28 0%,#32134e 48%,#190b2b 100%)}
+.stage:before,.stage:after{content:"";position:absolute;z-index:-1;inset:7%;border:2px solid rgba(201,243,106,.23);border-radius:48%;transform:rotate(-8deg) scaleX(1.2);box-shadow:0 0 90px rgba(255,109,182,.13),inset 0 0 90px rgba(86,224,208,.08)}
+.stage:after{inset:13%;border-color:rgba(255,138,36,.2);transform:rotate(8deg) scaleX(1.4)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+.content{width:min(900px,100%);text-align:center;position:relative;z-index:1;animation:arrive 1s cubic-bezier(.2,.7,.2,1) both}
+.brand{width:clamp(82px,11vw,124px);height:clamp(82px,11vw,124px);display:grid;place-items:center;margin:0 auto 25px;border:3px solid var(--lime);border-radius:34% 66% 58% 42% / 42% 40% 60% 58%;background:linear-gradient(145deg,var(--orange),#ff5c9d 55%,#8951d4);box-shadow:0 0 0 8px rgba(201,243,106,.09),0 0 45px rgba(255,109,182,.35);font-size:clamp(45px,6vw,66px);transform:rotate(-7deg)}
+.kicker{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--lime);font-size:11px;letter-spacing:.25em;font-weight:700;text-transform:uppercase;margin:0 0 22px}
+.kicker:before,.kicker:after{content:"";height:2px;width:38px;background:var(--orange);border-radius:5px}
+h1{font-family:'Creepster',cursive;font-size:clamp(58px,10vw,116px);font-weight:400;letter-spacing:.025em;line-height:.88;margin:0 auto 22px;color:#fff;text-shadow:4px 5px 0 #71349a,0 0 32px rgba(255,109,182,.42)}
+h1 span{display:block;color:var(--lime);font-family:'Righteous',sans-serif;font-size:.62em;letter-spacing:.04em;line-height:1.15;text-shadow:3px 4px 0 #7c3b8e,0 0 25px rgba(201,243,106,.24)}
+.sub{font-size:clamp(11px,1.5vw,14px);font-weight:600;letter-spacing:.19em;color:rgba(255,255,255,.72);text-transform:uppercase;margin:0 0 25px}
+.demo-note{display:inline-flex;align-items:center;gap:9px;margin:0 auto 22px;padding:9px 14px;border:1px solid rgba(201,243,106,.55);border-radius:999px;color:var(--lime);background:rgba(201,243,106,.09);font-size:10px;font-weight:700;letter-spacing:.13em}
+.demo-note:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+.actions{display:flex;flex-direction:column;align-items:center;gap:13px}
+.enter{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:280px;padding:18px 30px;border:2px solid #ffd17b;border-radius:16px 7px 16px 7px;background:linear-gradient(180deg,#ff9b35,#f05b77 58%,#a849bd);color:#fff;text-decoration:none;font-family:'Righteous',sans-serif;font-size:15px;font-weight:700;letter-spacing:.12em;text-shadow:0 2px 3px rgba(50,12,60,.45);box-shadow:0 0 0 5px rgba(255,138,36,.12),0 13px 42px rgba(255,91,135,.25),inset 0 2px 0 rgba(255,255,255,.3);cursor:pointer;transition:transform .2s,filter .2s}
+.enter:hover{transform:translateY(-3px) rotate(-1deg);filter:brightness(1.12)}
+.status{width:min(460px,100%);min-height:20px;margin:5px auto 0;color:rgba(255,255,255,.65);font-size:11px;line-height:1.6}
+.foot{position:absolute;bottom:25px;left:20px;right:20px;text-align:center;color:rgba(201,243,106,.55);font-size:9px;font-weight:600;letter-spacing:.22em}
+.float{position:absolute;z-index:0;font-size:clamp(22px,4vw,42px);opacity:.75;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));animation:bob 4s ease-in-out infinite}
+.f1{top:17%;left:13%}.f2{top:22%;right:14%;animation-delay:-1.3s}.f3{bottom:19%;left:17%;animation-delay:-2.1s}.f4{bottom:17%;right:16%;animation-delay:-.7s}
+@keyframes arrive{from{opacity:0;transform:translateY(16px) scale(.98);filter:blur(4px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-12px) rotate(7deg)}}
+@media(max-width:600px){.stage:before{inset:4%}.stage:after{inset:10%}.brand{margin-bottom:22px}.sub{letter-spacing:.1em;line-height:1.6}.enter{width:min(100%,310px)}.foot{font-size:8px;letter-spacing:.12em}.f1{left:5%;top:10%}.f2{right:5%;top:13%}.f3{left:7%;bottom:13%}.f4{right:7%;bottom:12%}}
+@media(prefers-reduced-motion:reduce){.content,.float{animation:none}.enter{transition:none}}
 </style>
 </head>
 <body>
-<div class="topbar"><span>👻 THE SILLIEST BANK IN THE UNIVERSE</span><span>IMAGINATION DEPOSITED DAILY ✦</span></div>
-<header>
-<a class="brand" href="#" aria-label="Spanky Vempire home"><span class="brand-mark">🦇</span><span class="brand-name">SPANKY VEMPIRE<small>THE MONSTER MONEY VAULT</small></span></a>
-<nav class="nav" aria-label="Main navigation"><a href="#vault">My Vault</a><a href="#goals">Dream Goals</a><a href="#quests">Monster Missions</a><a href="#club">The Clubhouse</a><a href="og-spanky.html">OG SPANKY’S CASTLE 👑</a></nav>
-</header>
-<main>
-<section class="hero">
-<div><div class="eyebrow">✦ A tiny bank for gigantic imaginations ✦</div><h1>WELCOME TO<br><em>THE VEMPIRE!</em></h1><p>Where little legends save pretend treasure, complete monster missions and build BIG ideas. No boring bank stuff. Just spooky-good fun!</p><div class="hero-actions"><a class="btn btn-lime" href="#vault">ENTER MY VAULT ✨</a><a class="btn btn-white" href="#quests">FIND A MISSION</a></div></div>
-<div class="hero-art"><div class="vault-door"><div class="vault-inner"><span class="monster" aria-label="friendly monster">👾</span><span class="orbit one">⭐</span><span class="orbit two">🪙</span></div></div><div class="sticker">100%<br>MONSTER<br>APPROVED!</div></div>
-</section>
-<section class="section" id="vault">
-<div class="section-head"><div><div class="eyebrow" style="color:#8a4ac4">01 / YOUR SECRET SPACE</div><h2>THE MINI VAULT</h2></div><p>Your treasure is pretend Vempire currency. Play around, make a plan and see your balance change!</p></div>
-<div class="dashboard">
-<div class="panel balance-panel"><div class="panel-label">🪙 YOUR BOO BUCKS BALANCE</div><div class="balance"><span id="balance">250</span> <small>BOO BUCKS</small></div><div>Official currency of absolutely nowhere. Extremely valuable to monsters.</div><div class="balance-actions"><button class="btn btn-white" id="daily">CLAIM DAILY 25</button><button class="btn btn-white" id="deposit">SAVE 10</button><button class="btn btn-white" id="spend">SPEND 10</button></div><div class="mini-stat"><div class="stat"><strong id="saved">40</strong><span>BUCKS SAVED</span></div><div class="stat"><strong id="streak">1 ✨</strong><span>MISSION STREAK</span></div></div><p class="tiny">Demo balance lives only in this browser. It is not money and cannot be exchanged.</p></div>
-<div class="panel side-panel"><div class="panel-label">🎯 THIS WEEK'S BIG DREAM</div><h3>THE MEGA MONSTER TREEHOUSE</h3><p>Save your pretend bucks and make a plan for your next big idea.</p><div class="progress"><span id="goalProgress"></span></div><strong><span id="goalSaved">40</span> / 100 BOO BUCKS</strong><p class="tiny">Every great idea starts with a tiny step.</p></div>
+<main class="stage">
+<div class="grain" aria-hidden="true"></div>
+<div class="float f1" aria-hidden="true">👻</div>
+<div class="float f2" aria-hidden="true">🦇</div>
+<div class="float f3" aria-hidden="true">🍬</div>
+<div class="float f4" aria-hidden="true">🧟</div>
+<section class="content" aria-labelledby="welcome-title">
+<div class="brand" aria-hidden="true">👑</div>
+<p class="kicker">A MONSTER KINGDOM FOR BIG IMAGINATIONS</p>
+<h1 id="welcome-title">WELCOME TO <span>SPANKY VEMPIRE</span></h1>
+<p class="sub">Where little monsters dream up BIG adventures.</p>
+<p class="demo-note">GOOD VIBES · BIG IDEAS · BOO BUCKS</p>
+<div class="actions">
+<a class="enter" href="./og-spanky.html">ENTER THE VEMPIRE <span aria-hidden="true">↗</span></a>
+<p class="status">A playful place to explore, learn and let your imagination run wild.</p>
 </div>
 </section>
-<section class="section" id="goals">
-<div class="section-head"><div><div class="eyebrow" style="color:#8a4ac4">02 / DREAM IT. PLAN IT.</div><h2>THE TREASURE CHESTS</h2></div><p>Choose a pretend savings goal. Big dreams are built one little step at a time.</p></div>
-<div class="goal-grid">
-<article class="goal"><div class="goal-icon">🏰</div><h3>Monster Treehouse</h3><p>A secret hideout with a slide, snack lab and telescope.</p><div class="progress"><span style="--progress:40%"></span></div><small>40 / 100 BOO BUCKS</small></article>
-<article class="goal"><div class="goal-icon">🚀</div><h3>Moon Jelly Rocket</h3><p>A pretend rocket to visit the moon monsters.</p><div class="progress"><span style="--progress:20%"></span></div><small>20 / 100 BOO BUCKS</small></article>
-<article class="goal"><div class="goal-icon">🐉</div><h3>Dragon Art Kit</h3><p>Paints, paper and a notebook for wild inventions.</p><div class="progress"><span style="--progress:65%"></span></div><small>65 / 100 BOO BUCKS</small></article>
-</div>
-</section>
-<section class="section" id="quests">
-<div class="section-head"><div><div class="eyebrow" style="color:#8a4ac4">03 / LEARN WHILE YOU PLAY</div><h2>MONSTER MISSIONS</h2></div><p>Complete a little challenge to earn pretend Boo Bucks. Ask a grown-up to join the fun!</p></div>
-<div class="quest-grid">
-<article class="quest" id="q1"><div class="quest-icon">🧠</div><h3>Needs vs. Wants</h3><p>Name one thing you need and one thing you want. Can you explain the difference?</p><button class="btn" data-quest="q1">MISSION COMPLETE +15</button></article>
-<article class="quest" id="q2"><div class="quest-icon">🐷</div><h3>Make a Saving Plan</h3><p>Pick a goal and think of one small way to save towards it this week.</p><button class="btn" data-quest="q2">MISSION COMPLETE +15</button></article>
-<article class="quest" id="q3"><div class="quest-icon">💡</div><h3>Invent a Business</h3><p>Dream up a silly business. What would you make, and who might enjoy it?</p><button class="btn" data-quest="q3">MISSION COMPLETE +15</button></article>
-</div>
-</section>
-<section class="section" id="club">
-<div class="section-head"><div><div class="eyebrow" style="color:#8a4ac4">04 / THE FRIENDLY MONSTER ZONE</div><h2>THE CLUBHOUSE</h2></div><p>More ways to grow your imagination. No scary stuff. Just curious minds and good ideas.</p></div>
-<div class="feature-grid">
-<article class="feature"><div class="icon">🎮</div><h3>THE PLAY LAB</h3><p>Mini games, puzzles and silly challenges for curious brains.</p></article>
-<article class="feature"><div class="icon">📚</div><h3>THE WISE OWL</h3><p>Short stories about choices, kindness, creativity and saving.</p></article>
-<article class="feature"><div class="icon">🏆</div><h3>BADGE CAVE</h3><p>Collect pretend badges for learning, helping and trying new things.</p></article>
-</div>
-</section>
-<div class="ticker">🦇 THINK BIG. SAVE SMALL. STAY SPOOKY. 🦇</div>
+<div class="foot">SPANKY VEMPIRE · THE MONSTER KINGDOM · EST. EVERY DAY</div>
 </main>
-<section class="grownups"><div><h2>🧡 A NOTE FOR GROWN-UPS</h2><p>SPANKY VEMPIRE is a playful educational concept. Boo Bucks are fictional points with no cash value. This demo has no sign-in, payments, crypto, advertising, chat, or collection of children's personal information. Any real-world purchases or financial decisions should stay with a parent or guardian.</p></div><a href="#vault">Back to the Vault ↑</a></section>
-<footer><div><strong>SPANKY VEMPIRE</strong> · THE MONSTER MONEY VAULT</div><div>Made for big imaginations. Not real banking. 👾</div></footer>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script>
-(function(){
- const KEY='spankyVempireDemoV1';
- let state={balance:250,saved:40,streak:1,claimed:false,done:[]};
- try{const old=JSON.parse(localStorage.getItem(KEY)||'null');if(old&&typeof old.balance==='number')state={...state,...old}}catch(e){}
- const $=id=>document.getElementById(id);
- function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}render()}
- function render(){$('balance').textContent=state.balance;$('saved').textContent=state.saved;$('streak').textContent=state.streak+' ✨';$('goalSaved').textContent=state.saved;$('goalProgress').style.width=Math.min(100,state.saved)+'%';document.querySelectorAll('[data-quest]').forEach(b=>{const done=state.done.includes(b.dataset.quest);b.textContent=done?'MISSION COMPLETE ✓':'MISSION COMPLETE +15';b.closest('.quest').classList.toggle('done',done);b.disabled=done})}
- let toastTimer;function toast(msg){const el=$('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)}
- $('daily').addEventListener('click',()=>{if(state.claimed){toast('Your daily treasure is already claimed. See you tomorrow! 👻');return}state.balance+=25;state.claimed=true;save();toast('25 BOO BUCKS added. CHA-CHING! 🪙')});
- $('deposit').addEventListener('click',()=>{if(state.balance<10){toast('Not enough Boo Bucks yet. Try a mission!');return}state.balance-=10;state.saved+=10;save();toast('10 Boo Bucks tucked safely away! 🐷')});
- $('spend').addEventListener('click',()=>{if(state.balance<10){toast('Your monster wallet needs more Boo Bucks!');return}state.balance-=10;save();toast('10 Boo Bucks spent on… imaginary snacks! 🍪')});
- document.querySelectorAll('[data-quest]').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.quest;if(state.done.includes(id))return;state.done.push(id);state.balance+=15;state.streak++;save();toast('Mission complete! +15 BOO BUCKS. You legend! ⭐')}));
- render();
-})();
-</script>
 </body>
 </html>
