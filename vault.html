@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#25103f">
+<meta name="description" content="Explore the SPANKY VEMPIRE — a playful monster kingdom full of friendly quests, creative ideas and imaginary treasure.">
+<title>THE VEMPIRE VAULT — SPANKY VEMPIRE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Fredoka:wght@400;500;600;700&family=Righteous&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#180b29;--panel:#2a1640;--panel2:#3b2056;--purple:#7b45b5;--orange:#ff963d;--lime:#d8ff70;--pink:#ff78bb;--teal:#69ead7;--cream:#fff8e9;--muted:#c6b8d8;--line:#a77ad466}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#462064 0,#25103f 42%,#13091f 100%);color:var(--cream);font-family:Fredoka,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}.topbar{width:min(1400px,100%);margin:auto;padding:22px 5vw;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font:2rem Creepster;color:var(--lime);letter-spacing:.04em;text-shadow:2px 3px #6d338f}.back{font-size:11px;letter-spacing:.1em;font-weight:700;color:var(--lime);border:1px solid #d8ff7066;border-radius:30px;padding:10px 15px}
+.intro{text-align:center;padding:18px 20px 12px}.eyebrow{font-size:10px;letter-spacing:.35em;color:var(--lime);font-weight:700}
+h1{font:clamp(48px,7vw,82px)/.9 Creepster;margin:16px 0;color:#fff;text-shadow:4px 5px #6e3697,0 0 24px #ff78bb55}
+.intro p{font-size:12px;line-height:1.8;letter-spacing:.1em;color:#d9cde7;margin:0 auto;max-width:620px}
+.map-wrap{width:min(1280px,94vw);margin:36px auto 0;padding:15px 0 35px}.map-label{text-align:center;color:#d5c2e8;font-size:10px;letter-spacing:.25em;margin-bottom:18px}
+.map-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,1.12fr) minmax(0,1fr);grid-template-rows:repeat(3,auto);gap:20px;align-items:stretch}
+.node{min-width:0;min-height:132px;border:2px solid #a77ad466;border-radius:20px;background:linear-gradient(145deg,rgba(70,39,98,.96),rgba(35,17,53,.98));padding:16px;display:flex;gap:13px;align-items:center;box-shadow:0 10px 26px #08041188,inset 0 1px #ffffff12;transition:transform .2s,border-color .2s,box-shadow .2s}
+.node:hover{transform:translateY(-4px) rotate(-.4deg);border-color:var(--lime);box-shadow:0 15px 32px #080411aa,0 0 20px #d8ff7022}
+.node-media{width:72px;height:72px;flex:0 0 72px;border:2px solid #ffffff22;border-radius:20px;background:linear-gradient(145deg,#ff963d,#ff78bb);display:grid;place-items:center;font-size:38px;box-shadow:4px 5px #170a26}
+.node-copy{min-width:0}.node-kicker{font-size:9px;letter-spacing:.16em;color:var(--lime);font-weight:700;margin-bottom:6px}
+.node h2{font:1.25rem Righteous;margin:0 0 7px;line-height:1.05}.node p{font-size:11px;line-height:1.5;color:#d3c5e0;margin:0}
+.node .status{display:inline-block;margin-top:9px;font-size:8px;letter-spacing:.12em;color:var(--teal);font-weight:700}
+.vault-core{grid-column:2;grid-row:1/4;min-height:450px;border:2px solid #d8ff70a6;border-radius:28px;background:radial-gradient(ellipse at 50% 35%,#7745a9 0,#3a1d57 48%,#1b0c2c 100%);box-shadow:0 0 0 7px #d8ff7010,0 0 55px #ff78bb22,inset 0 0 45px #08041188;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 22px;position:relative;overflow:hidden}
+.vault-core:before,.vault-core:after{content:"";position:absolute;border:2px solid #d8ff7030;border-radius:50%;width:370px;height:370px;max-width:130%;pointer-events:none}
+.vault-core:after{width:300px;height:300px;border-color:#ff963d38}
+.core-orbit{position:absolute;width:440px;height:440px;max-width:150%;border:1px dashed #69ead755;border-radius:50%;animation:spin 55s linear infinite}
+.core-orbit:before{content:"✦";position:absolute;top:42px;left:55px;color:var(--lime);font-size:22px;text-shadow:0 0 12px var(--lime)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core-emoji{position:relative;z-index:1;font-size:clamp(82px,11vw,130px);filter:drop-shadow(0 9px 0 #180b29);margin-bottom:18px}
+.core-tag{position:relative;z-index:1;font-size:9px;letter-spacing:.32em;color:var(--lime);font-weight:700}
+.vault-core h2{position:relative;z-index:1;font:clamp(40px,5vw,62px)/.9 Creepster;margin:13px 0;color:#fff;text-shadow:3px 4px #6e3697}
+.vault-core p{position:relative;z-index:1;color:#e6d9f2;font-size:12px;line-height:1.7;max-width:280px;margin:0}
+.core-seal{position:relative;z-index:1;margin-top:22px;border:2px solid var(--lime);color:var(--ink);border-radius:30px;padding:11px 18px;font-size:10px;font-weight:700;letter-spacing:.15em;background:var(--lime);box-shadow:4px 5px #170a26}
+.pos-a{grid-column:1;grid-row:1}.pos-b{grid-column:3;grid-row:1}.pos-c{grid-column:1;grid-row:2}.pos-d{grid-column:3;grid-row:2}.pos-e{grid-column:1;grid-row:3}.pos-f{grid-column:3;grid-row:3}
+.section{width:min(1100px,92vw);margin:36px auto 0;padding:28px;border:2px solid #a77ad455;border-radius:24px;background:linear-gradient(145deg,#321b4b,#211034);box-shadow:0 12px 30px #08041166}
+.section-head{text-align:center;margin-bottom:22px}.section-head h2{font:clamp(34px,5vw,48px) Creepster;color:var(--lime);margin:8px 0}.section-head p{color:#d5c6e3;font-size:12px;line-height:1.6;margin:0 auto;max-width:650px}
+.quest-card{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:23px;border-radius:19px;background:linear-gradient(100deg,#ff963d,#ff78bb);color:#241033;border:2px solid #ffd7a3;box-shadow:5px 6px #160a25}
+.quest-card h3{font:1.6rem Righteous;margin:0 0 7px}.quest-card p{margin:0;line-height:1.5;font-size:13px}
+.btn{border:2px solid #25103d;border-radius:13px;background:var(--lime);color:#25103d;padding:12px 18px;font:700 14px Fredoka;box-shadow:4px 4px #25103d;cursor:pointer}.btn:active{transform:translate(2px,2px);box-shadow:2px 2px #25103d}
+.challenge{margin-top:15px;min-height:48px;padding:13px 16px;border:1px dashed #d8ff7077;border-radius:14px;color:var(--lime);font-weight:600;text-align:center}
+.boo-panel{display:flex;align-items:center;justify-content:center;gap:15px;flex-wrap:wrap;text-align:center}.boo-count{font:2.4rem Righteous;color:var(--lime)}.boo-panel p{margin:4px 0;color:#d5c6e3;font-size:12px}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.room{padding:18px;border-radius:18px;background:#fff8e9;color:#28123c;border:2px solid #ffcf83;min-height:150px}.room .emoji{font-size:30px}.room h3{font:1.1rem Righteous;margin:8px 0}.room p{font-size:11px;line-height:1.5;margin:0;color:#5a4669}
+.grownup{width:min(1100px,92vw);margin:30px auto;padding:19px 22px;border:1px dashed #d8ff7080;border-radius:17px;color:#d8cce5;font-size:11px;line-height:1.7}.grownup strong{color:var(--lime)}
+footer{text-align:center;padding:30px 18px 42px;color:#b8a5cb;font-size:9px;letter-spacing:.15em}footer b{color:var(--lime)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,150px);background:#25103d;color:white;border:2px solid var(--lime);border-radius:15px;padding:13px 18px;font-weight:700;box-shadow:0 8px 28px #0008;transition:transform .25s;z-index:5;text-align:center;width:max-content;max-width:90vw}.toast.show{transform:translate(-50%,0)}
+@media(max-width:850px){.map-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.vault-core{grid-column:1/3;grid-row:1;min-height:350px}.pos-a,.pos-b,.pos-c,.pos-d,.pos-e,.pos-f{grid-column:auto;grid-row:auto}.rooms{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.topbar{padding:18px 5vw}.brand{font-size:1.55rem}.map-grid{grid-template-columns:1fr}.vault-core{grid-column:1;grid-row:1;min-height:330px}.node{min-height:110px}.section{padding:20px 15px}.rooms{grid-template-columns:1fr}.quest-card{padding:18px}.quest-card .btn{width:100%}.intro p{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.core-orbit{animation:none}.node,.btn,.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./index.html">👑 SPANKY VEMPIRE</a><a class="back" href="./og-spanky.html">MEET OG SPANKY ↗</a></header>
+<section class="intro"><div class="eyebrow">THE ROYAL MONSTER HEADQUARTERS</div><h1>THE VEMPIRE VAULT</h1><p>ONE KINGDOM. MANY ADVENTURES. A WHOLE LOT OF MONSTER MAGIC.<br>Pick a door, meet the crew and let your imagination loose.</p></section>
+<main>
+<section class="map-wrap" aria-label="Vempire kingdom map"><div class="map-label">✦ THE OFFICIAL MONSTER KINGDOM MAP ✦</div>
+<div class="map-grid">
+<a class="node pos-a" href="./og-spanky.html"><div class="node-media">🏰</div><div class="node-copy"><div class="node-kicker">01 / CASTLE HQ</div><h2>OG SPANKY'S CASTLE</h2><p>Meet the little monster king and explore his royal headquarters.</p><span class="status">OPEN THE CASTLE ↗</span></div></a>
+<a class="node pos-b" href="#boo-bucks"><div class="node-media">💎</div><div class="node-copy"><div class="node-kicker">02 / PRETEND TREASURE</div><h2>THE BOO BUCKS VAULT</h2><p>Collect imaginary points for trying challenges and sharing kind ideas.</p><span class="status">JUST FOR FUN · NO CASH VALUE</span></div></a>
+<a class="node pos-c" href="#missions"><div class="node-media">🧭</div><div class="node-copy"><div class="node-kicker">03 / ADVENTURE ZONE</div><h2>MONSTER MISSIONS</h2><p>Friendly puzzles, creative quests and tiny acts of kindness.</p><span class="status">START A QUEST ↓</span></div></a>
+<a class="node pos-d" href="#invention-lab"><div class="node-media">💡</div><div class="node-copy"><div class="node-kicker">04 / MAKE SOMETHING</div><h2>THE INVENTION LAB</h2><p>Dream up gadgets, draw wild ideas and invent a better tomorrow.</p><span class="status">GET CREATIVE ↓</span></div></a>
+<a class="node pos-e" href="#monster-club"><div class="node-media">🐲</div><div class="node-copy"><div class="node-kicker">05 / FRIENDLY CREW</div><h2>THE MONSTER CLUB</h2><p>Meet the friendly creatures and imagine their funny personalities.</p><span class="status">MEET THE CREW ↓</span></div></a>
+<a class="node pos-f" href="#dream-worlds"><div class="node-media">🌀</div><div class="node-copy"><div class="node-kicker">06 / IMAGINATION PORTAL</div><h2>THE SECRET PORTAL</h2><p>Travel to candy caves, cloud cities and underwater kingdoms.</p><span class="status">OPEN A NEW WORLD ↓</span></div></a>
+<div class="vault-core"><div class="core-orbit" aria-hidden="true"></div><div class="core-emoji" aria-hidden="true">👾👑</div><div class="core-tag">WELCOME TO THE KINGDOM</div><h2>SPANKY VEMPIRE</h2><p>A monster-sized playground for big ideas, brave tries and brilliant imaginations.</p><a class="core-seal" href="#missions">CHOOSE YOUR ADVENTURE ↓</a></div>
+</div></section>
+<section class="section" id="missions"><div class="section-head"><div class="eyebrow">07 / THE DAILY MONSTER MISSION</div><h2>YOUR NEXT BIG QUEST</h2><p>Every great monster starts with one little idea. Tap the button for a fresh challenge you can do with a grown-up or on your own.</p></div><div class="quest-card"><div><h3>THE BRAVE-IDEA GENERATOR</h3><p>One tiny quest. One giant imagination. Let's go!</p></div><button class="btn" id="new-quest" type="button">GIVE ME A QUEST ✨</button></div><div class="challenge" id="challenge" aria-live="polite">Your first quest is waiting. Press the button, little legend!</div></section>
+<section class="section" id="boo-bucks"><div class="section-head"><div class="eyebrow">08 / THE PRETEND TREASURE ROOM</div><h2>BOO BUCKS</h2><p>These are make-believe points for play only. They cannot be bought, sold, exchanged or turned into real money.</p></div><div class="boo-panel"><div style="font-size:42px">🪙</div><div><div class="boo-count"><span id="boo-count">0</span> BOO BUCKS</div><p>Earn a pretend point when you finish a mission.</p></div><button class="btn" id="earn-buck" type="button">I DID IT! +1 ⭐</button></div></section>
+<section class="section" id="invention-lab"><div class="section-head"><div class="eyebrow">09 / THE IDEA FACTORY</div><h2>THE INVENTION LAB</h2><p>No idea is too silly. The best inventions often begin with a wild question.</p></div><div class="rooms"><article class="room"><div class="emoji">🚀</div><h3>THE WHAT-IF MACHINE</h3><p>What if your shoes could fly? Draw what happens next.</p></article><article class="room"><div class="emoji">🧪</div><h3>THE MIX-UP DESK</h3><p>Combine two everyday objects and invent something completely new.</p></article><article class="room"><div class="emoji">🎨</div><h3>THE DESIGN DEN</h3><p>Create a flag, badge or uniform for your very own monster team.</p></article></div></section>
+<section class="section" id="monster-club"><div class="section-head"><div class="eyebrow">10 / FRIENDS OF THE VEMPIRE</div><h2>THE MONSTER CLUB</h2><p>Friendly faces, funny names and big personalities. Which one would you invite to your imaginary clubhouse?</p></div><div class="rooms"><article class="room"><div class="emoji">👾</div><h3>OG SPANKY</h3><p>The curious little king. Loves big ideas, silly jokes and helping his friends.</p></article><article class="room"><div class="emoji">🦇</div><h3>BATTY BOO</h3><p>A night-time explorer who is brilliant at spotting hidden clues.</p></article><article class="room"><div class="emoji">🍮</div><h3>JELLYBELLY</h3><p>A wobbly inventor who thinks every problem can be solved with pudding.</p></article></div></section>
+<section class="section" id="dream-worlds"><div class="section-head"><div class="eyebrow">11 / THE SECRET PORTAL</div><h2>WHERE SHALL WE GO?</h2><p>Choose a world to imagine. No map required — your brain is the spaceship.</p></div><div class="rooms"><article class="room"><div class="emoji">🍭</div><h3>CANDY CAVES</h3><p>A sweet underground world made of colourful crystals and marshmallow mountains.</p></article><article class="room"><div class="emoji">☁️</div><h3>CLOUD CITY</h3><p>A floating town where houses have wings and the buses are giant friendly birds.</p></article><article class="room"><div class="emoji">🐠</div><h3>UNDERSEA TOWN</h3><p>An ocean kingdom where fish tell jokes and coral grows into castles.</p></article></div></section>
+<aside class="grownup"><strong>🧡 A NOTE FOR GROWN-UPS</strong><br>SPANKY VEMPIRE is a playful pretend world. Boo Bucks are fictional game points with no cash value. This website does not offer wallet connections, cryptocurrency, payments, purchases, chat or advertising, and it does not ask children to submit personal information. Please enjoy activities with a trusted grown-up.</aside>
+</main>
+<footer><b>SPANKY VEMPIRE</b> · BIG IDEAS · FRIENDLY MONSTERS · IMAGINARY ADVENTURES · EST. EVERY DAY</footer>
+<div class="toast" id="toast" role="status" aria-live="polite">BOO-YAH! YOU EARNED A PRETEND BOO BUCK! ⭐</div>
+<script>
+(() => {
+ const quests = [
+  "Draw a monster who helps people. What is its superpower?",
+  "Invent a machine that makes one boring chore more fun.",
+  "Think of three kind things you could do for someone today.",
+  "Design a flag for a brand-new imaginary kingdom.",
+  "Make up a silly name for a friendly dragon and draw its home.",
+  "Imagine a planet where everything floats. What would school look like?",
+  "Create a secret handshake with someone in your family.",
+  "Invent a new sport that can be played with a rolled-up sock.",
+  "Draw the world's funniest robot. What makes it laugh?",
+  "Think of one thing you learned this week and teach it to a grown-up."
+ ];
+ const challenge = document.getElementById('challenge');
+ const count = document.getElementById('boo-count');
+ const toast = document.getElementById('toast');
+ let booBucks = 0;
+ document.getElementById('new-quest').addEventListener('click', () => {
+   const current = challenge.textContent;
+   let next = quests[Math.floor(Math.random()*quests.length)];
+   if (quests.length > 1 && next === current) next = quests[(quests.indexOf(next)+1)%quests.length];
+   challenge.textContent = "YOUR QUEST: " + next;
+ });
+ document.getElementById('earn-buck').addEventListener('click', () => {
+   booBucks += 1;
+   count.textContent = String(booBucks);
+   toast.classList.add('show');
+   window.setTimeout(() => toast.classList.remove('show'), 2200);
+ });
+})();
+</script>
+</body>
+</html>
